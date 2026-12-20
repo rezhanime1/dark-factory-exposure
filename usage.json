@@ -1,0 +1,33 @@
+{
+  "note": "Seats run a custom ACP harness, not Claude Code/Codex, so `harness usage` cannot read their logs (participant guide: report model/tokens/time/spend in FACTORY.md). Token counts were not recorded by the seat harness; no figures are invented here.",
+  "spend_usd": 0,
+  "models": [
+    {
+      "model": "gemini-3-flash-preview",
+      "provider": "Google AI Studio (free tier)",
+      "role": "primary brain, all three seats",
+      "tokens": null,
+      "cost_usd": 0
+    },
+    {
+      "model": "ernie-5.5-flash-preview:free",
+      "provider": "CrowLLM (free tier)",
+      "role": "fallback when Gemini quota/429",
+      "tokens": null,
+      "cost_usd": 0
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "provider": "Groq (free tier)",
+      "role": "second fallback",
+      "tokens": null,
+      "cost_usd": 0
+    }
+  ],
+  "seat_history_messages_at_export": {
+    "planner": 60,
+    "builder": 60,
+    "checker": 18
+  },
+  "exported_at": "2026-12-17T07:08:41.403214+00:00"
+}
